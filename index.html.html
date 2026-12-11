@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#142b45">
+<title>अध्ययन पथ | UPSC & RAS तैयारी</title>
+<style>
+:root{--navy:#142b45;--blue:#1d527d;--gold:#e6ad48;--cream:#f5f7fa;--ink:#1c2b39;--muted:#637386;--white:#fff;--line:#e4eaf0;--green:#247a62}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;line-height:1.6}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 14px #10243b33}
+.top{max-width:1180px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px}.logo{width:40px;height:40px;border-radius:12px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:900}
+nav{display:flex;gap:6px;flex-wrap:wrap}nav a{color:#e8eff7;text-decoration:none;padding:8px 10px;border-radius:8px;font-size:14px}nav a:hover{background:#ffffff1a}
+.menu{display:none;background:transparent;border:1px solid #ffffff55;color:white;border-radius:8px;padding:7px 10px}
+.hero{background:linear-gradient(115deg,#142b45 0%,#1c527a 68%,#287b83 100%);color:white;padding:54px 20px 46px}
+.wrap{max-width:1180px;margin:auto}.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:30px;align-items:center}
+.eyebrow{color:#ffd88c;font-size:13px;font-weight:800;letter-spacing:.7px}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.2;margin:12px 0}.hero p{color:#e4edf5;max-width:680px;margin:0 0 22px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border:0;border-radius:10px;padding:11px 17px;font-weight:750;cursor:pointer;text-decoration:none;display:inline-block}.primary{background:var(--gold);color:#172d43}.secondary{border:1px solid #ffffff88;color:white;background:#ffffff12}
+.hero-card{background:#ffffff13;border:1px solid #ffffff30;border-radius:18px;padding:20px;backdrop-filter:blur(5px)}.hero-card h3{margin:0 0 12px}.quick{display:grid;grid-template-columns:1fr 1fr;gap:10px}.quick div{background:#ffffff12;border-radius:10px;padding:12px}.quick b{display:block;font-size:20px;color:#ffd88c}.quick small{color:#e6edf4}
+main{max-width:1180px;margin:28px auto;padding:0 20px}.section{margin:34px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:15px}.section h2{margin:0;color:var(--navy);font-size:25px}.sub{color:var(--muted);font-size:14px;margin:3px 0 0}
+.searchbar{display:flex;gap:8px;max-width:430px;width:100%}.searchbar input{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;font:inherit;background:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:0 4px 16px #142b4508}.card:hover{transform:translateY(-2px);box-shadow:0 9px 22px #142b4512;transition:.2s}.icon{width:42px;height:42px;border-radius:12px;background:#edf4f9;display:grid;place-items:center;font-size:21px;margin-bottom:10px}.card h3{margin:0 0 5px;color:var(--navy);font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.card button,.linkbtn{margin-top:13px;border:0;background:#edf4f9;color:var(--blue);font-weight:750;padding:8px 11px;border-radius:8px;cursor:pointer}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:20px}.panel h3{margin:0 0 12px;color:var(--navy)}.list{display:grid;gap:9px}.list a,.list button{border:0;border-bottom:1px solid var(--line);padding:9px 2px;text-align:left;text-decoration:none;color:#29465f;background:transparent;font:inherit;cursor:pointer}.list a:last-child,.list button:last-child{border:0}
+.tag{display:inline-block;font-size:11px;font-weight:800;padding:3px 8px;border-radius:20px;background:#eaf4ef;color:var(--green);margin-right:5px}
+.notice{background:#fff8e9;border:1px solid #f3dfb5;padding:15px;border-radius:12px;color:#674d20;font-size:14px}
+.quiz-q{font-weight:750;margin:5px 0 12px}.option{display:block;width:100%;text-align:left;padding:10px 12px;margin:7px 0;border:1px solid var(--line);background:#fff;border-radius:9px;cursor:pointer}.option:hover{border-color:var(--blue);background:#f5f9fc}.feedback{font-weight:700;margin-top:10px;min-height:24px}
+footer{background:#10243b;color:#d9e4ef;margin-top:45px;padding:28px 20px}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#aebdcb}
+.modal{display:none;position:fixed;inset:0;background:#081727aa;z-index:30;padding:20px;align-items:center;justify-content:center}.modal.show{display:flex}.modal-box{max-width:620px;width:100%;max-height:85vh;overflow:auto;background:white;border-radius:16px;padding:22px}.modal-top{display:flex;justify-content:space-between;gap:10px}.close{border:0;background:#edf1f5;border-radius:8px;padding:6px 10px;cursor:pointer}
+@media(max-width:850px){nav{display:none;position:absolute;top:66px;left:0;right:0;background:var(--navy);padding:10px 18px 16px}nav.open{display:grid;grid-template-columns:1fr 1fr}.menu{display:block}.hero-grid{grid-template-columns:1fr}.hero-card{max-width:520px}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid,.split{grid-template-columns:1fr}.section-head{align-items:stretch;flex-direction:column}.searchbar{max-width:none}.hero{padding-top:38px}.top{padding:10px 14px}.brand{font-size:18px}main{padding:0 14px}}
+</style>
+</head>
+<body>
+<header><div class="top">
+ <div class="brand"><div class="logo">अ</div><span>अध्ययन पथ</span></div>
+ <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰ मेन्यू</button>
+ <nav>
+  <a href="#home">होम</a><a href="#upsc">UPSC</a><a href="#ras">RAS</a><a href="#current">करंट अफेयर्स</a><a href="#practice">टेस्ट</a><a href="#resources">संसाधन</a>
+ </nav>
+</div></header>
+<section class="hero" id="home"><div class="wrap hero-grid">
+ <div><div class="eyebrow">आपकी तैयारी • आपकी भाषा • आपका लक्ष्य</div>
+  <h1>UPSC और RAS की तैयारी,<br>एक ही जगह पर।</h1>
+  <p>हिंदी माध्यम के अभ्यर्थियों के लिए सिलेबस, नोट्स, करंट अफेयर्स, पिछले वर्षों के प्रश्न और अभ्यास टेस्ट का सरल अध्ययन मंच।</p>
+  <div class="actions"><a class="btn primary" href="#upsc">तैयारी शुरू करें</a><a class="btn secondary" href="#practice">MCQ हल करें</a></div>
+ </div>
+ <div class="hero-card"><h3>आज का अध्ययन लक्ष्य</h3><div class="quick">
+  <div><b>1 घंटा</b><small>स्थिर विषय अध्ययन</small></div><div><b>30 मिनट</b><small>करंट अफेयर्स</small></div>
+  <div><b>25 प्रश्न</b><small>MCQ अभ्यास</small></div><div><b>1 उत्तर</b><small>मुख्य परीक्षा लेखन</small></div>
+ </div></div>
+</div></section>
+<main>
+<section class="section"><div class="section-head"><div><h2>आपको क्या पढ़ना है?</h2><p class="sub">किसी भी विषय या सुविधा को खोजें।</p></div>
+<div class="searchbar"><input id="search" placeholder="जैसे: भारतीय संविधान, राजस्थान इतिहास..." oninput="filterCards()"></div></div>
+<div class="grid" id="featureGrid">
+ <article class="card" data-search="upsc prelims mains csat syllabus"><div class="icon">🏛️</div><h3>UPSC तैयारी</h3><p>Prelims, Mains, CSAT, GS और Essay के लिए व्यवस्थित अध्ययन सामग्री।</p><button onclick="openInfo('UPSC तैयारी','UPSC के लिए Prelims में GS Paper-I और CSAT, तथा Mains में Essay, GS-I से GS-IV और वैकल्पिक विषय की तैयारी करें। आधिकारिक अधिसूचना और नवीनतम सिलेबस अवश्य देखें।')">विवरण देखें →</button></article>
+ <article class="card" data-search="ras rajasthan prelims mains syllabus"><div class="icon">🏰</div><h3>RAS तैयारी</h3><p>राजस्थान इतिहास, भूगोल, कला-संस्कृति, राजनीति और अर्थव्यवस्था।</p><button onclick="openInfo('RAS तैयारी','RAS के लिए राजस्थान-विशेष अध्ययन के साथ भारतीय इतिहास, भूगोल, संविधान, अर्थव्यवस्था, विज्ञान और समसामयिक घटनाओं को जोड़कर पढ़ें। परीक्षा पैटर्न/सिलेबस RPSC की आधिकारिक वेबसाइट से सत्यापित करें।')">विवरण देखें →</button></article>
+ <article class="card" data-search="current affairs daily news editorial pib"><div class="icon">📰</div><h3>दैनिक करंट अफेयर्स</h3><p>राष्ट्रीय, अंतरराष्ट्रीय, अर्थव्यवस्था, विज्ञान और पर्यावरण।</p><button onclick="openInfo('दैनिक करंट अफेयर्स','हर खबर के नोट्स बनाएं: चर्चा में क्यों, पृष्ठभूमि, प्रमुख तथ्य, महत्व, चुनौतियां, सरकारी पहल और UPSC/RAS से संबंध। समाचार को PIB/आधिकारिक स्रोतों से क्रॉस-चेक करें।')">पढ़ने का तरीका →</button></article>
+ <article class="card" data-search="syllabus prelims mains csat gs essay"><div class="icon">📚</div><h3>सिलेबस और रणनीति</h3><p>विषयवार सिलेबस, टाइमटेबल, रिवीजन और तैयारी की रणनीति।</p><button onclick="openInfo('सिलेबस और रणनीति','सिलेबस को छोटे टॉपिक्स में बांटें। हर टॉपिक के लिए NCERT/मानक पुस्तक, संक्षिप्त नोट्स, PYQ, MCQ और रिवीजन रखें।')">खोलें →</button></article>
+ <article class="card" data-search="notes pdf history polity geography economy science"><div class="icon">📝</div><h3>हिंदी नोट्स</h3><p>इतिहास, भूगोल, राजव्यवस्था, अर्थव्यवस्था, विज्ञान और समाज।</p><button onclick="openInfo('हिंदी नोट्स','नोट्स में परिभाषा, पृष्ठभूमि, प्रमुख बिंदु, उदाहरण, मानचित्र/आरेख, चुनौतियां और निष्कर्ष शामिल करें। तथ्य और आंकड़े स्रोत सहित लिखें।')">विषय सूची →</button></article>
+ <article class="card" data-search="pyq previous year question prelims mains"><div class="icon">📖</div><h3>PYQ संग्रह</h3><p>पिछले वर्षों के प्रश्नों से परीक्षा की प्रवृत्ति समझें।</p><button onclick="openInfo('PYQ संग्रह','PYQ को वर्ष, पेपर, विषय और टॉपिक के अनुसार व्यवस्थित करें। प्रश्नों के मूल शब्द और वर्ष को आधिकारिक प्रश्नपत्र से मिलाएं; अनुमानित प्रश्न को PYQ न लिखें।')">कैसे उपयोग करें →</button></article>
+ <article class="card" data-search="mock test quiz mcq practice csat"><div class="icon">✅</div><h3>MCQ और मॉक टेस्ट</h3><p>विषयवार अभ्यास, उत्तर और व्याख्या के साथ।</p><button onclick="document.querySelector('#practice').scrollIntoView({behavior:'smooth'})">अभ्यास शुरू करें →</button></article>
+ <article class="card" data-search="video lecture 3d infographic map diagram"><div class="icon">🎥</div><h3>वीडियो और 3D क्लास</h3><p>कॉन्सेप्ट वीडियो, मानचित्र, टाइमलाइन और इन्फोग्राफिक्स।</p><button onclick="openInfo('वीडियो और 3D क्लास','इस सेक्शन में विषयवार वीडियो, 3D व्याख्या, मानचित्र और इन्फोग्राफिक्स जोड़े जा सकते हैं। हर वीडियो के साथ स्रोत और संदर्भ दें।')">वीडियो सेक्शन →</button></article>
+ <article class="card" data-search="study plan timetable progress tracker"><div class="icon">🗓️</div><h3>स्टडी प्लानर</h3><p>दैनिक लक्ष्य, साप्ताहिक रिवीजन और टेस्ट ट्रैकर।</p><button onclick="openInfo('स्टडी प्लानर','दैनिक लक्ष्य छोटा और मापने योग्य रखें: एक टॉपिक, 20–25 MCQ, करंट अफेयर्स और एक रिवीजन स्लॉट। हर रविवार प्रगति जांचें।')">योजना देखें →</button></article>
+</div></section>
+<section class="section" id="upsc"><div class="section-head"><div><h2>UPSC अध्ययन केंद्र</h2><p class="sub">संघ लोक सेवा आयोग की तैयारी के मुख्य क्षेत्र।</p></div></div>
+<div class="grid">
+ <article class="card"><div class="icon">🧭</div><h3>Prelims GS</h3><p>इतिहास, भूगोल, संविधान, अर्थव्यवस्था, पर्यावरण, विज्ञान और करंट अफेयर्स।</p></article>
+ <article class="card"><div class="icon">🧠</div><h3>CSAT</h3><p>रीजनिंग, गणितीय योग्यता, डेटा इंटरप्रिटेशन और बोधगम्यता।</p></article>
+ <article class="card"><div class="icon">✍️</div><h3>Mains GS और Essay</h3><p>GS-I, GS-II, GS-III, GS-IV, निबंध और उत्तर लेखन अभ्यास।</p></article>
+</div></section>
+<section class="section" id="ras"><div class="section-head"><div><h2>RAS / राजस्थान अध्ययन केंद्र</h2><p class="sub">राजस्थान-विशेष विषयों पर विशेष फोकस।</p></div></div>
+<div class="grid">
+ <article class="card"><div class="icon">🏺</div><h3>राजस्थान इतिहास</h3><p>प्राचीन, मध्यकालीन, आधुनिक इतिहास और प्रमुख व्यक्तित्व।</p></article>
+ <article class="card"><div class="icon">🎨</div><h3>कला एवं संस्कृति</h3><p>लोकदेवता, मेले, त्योहार, चित्रकला, स्थापत्य और लोकनृत्य।</p></article>
+ <article class="card"><div class="icon">🗺️</div><h3>राजस्थान भूगोल</h3><p>भौतिक प्रदेश, नदियां, झीलें, जलवायु, मिट्टी और संसाधन।</p></article>
+ <article class="card"><div class="icon">⚖️</div><h3>राजस्थान राजव्यवस्था</h3><p>राज्यपाल, मुख्यमंत्री, विधानसभा, पंचायती राज और प्रशासन।</p></article>
+ <article class="card"><div class="icon">📈</div><h3>राजस्थान अर्थव्यवस्था</h3><p>कृषि, उद्योग, बजट, योजनाएं, पर्यटन और आर्थिक सर्वेक्षण।</p></article>
+ <article class="card"><div class="icon">🌱</div><h3>राजस्थान पर्यावरण</h3><p>वन्यजीव, राष्ट्रीय उद्यान, अभयारण्य और संरक्षण पहल।</p></article>
+</div></section>
+<section class="section" id="current"><div class="section-head"><div><h2>करंट अफेयर्स डेस्क</h2><p class="sub">खबरों को परीक्षा उपयोगी नोट्स में बदलें।</p></div></div>
+<div class="split"><div class="panel"><h3>दैनिक नोट्स का प्रारूप</h3><div class="list">
+<a href="#resources">1. चर्चा में क्यों?</a><a href="#resources">2. पृष्ठभूमि और प्रमुख तथ्य</a><a href="#resources">3. संविधान / कानून / योजना</a><a href="#resources">4. महत्व, चुनौतियां और प्रभाव</a><a href="#resources">5. आगे की राह और निष्कर्ष</a>
+</div></div><div class="panel"><h3>विश्वसनीय स्रोत</h3><div class="list">
+<a href="https://pib.gov.in/" target="_blank" rel="noopener">PIB — सरकारी प्रेस विज्ञप्तियां ↗</a><a href="https://www.upsc.gov.in/" target="_blank" rel="noopener">UPSC — अधिसूचना और प्रश्नपत्र ↗</a><a href="https://rpsc.rajasthan.gov.in/" target="_blank" rel="noopener">RPSC — RAS सूचना और सिलेबस ↗</a><a href="https://www.imd.gov.in/" target="_blank" rel="noopener">IMD — मौसम और जलवायु ↗</a>
+</div></div></div></section>
+<section class="section" id="practice"><div class="section-head"><div><h2>आज का अभ्यास प्रश्न</h2><p class="sub">यह अभ्यास के लिए बनाया गया प्रश्न है, आधिकारिक PYQ नहीं।</p></div></div>
+<div class="panel"><span class="tag">भूगोल</span><span class="tag">Prelims अभ्यास</span><div class="quiz-q">भारतीय मानसून के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?</div>
+<button class="option" onclick="answer(this,false)">A. मानसून केवल पृथ्वी के घूर्णन से उत्पन्न होता है।</button>
+<button class="option" onclick="answer(this,true)">B. मानसून को स्थल-समुद्र तापांतर सहित कई वायुमंडलीय कारक प्रभावित करते हैं।</button>
+<button class="option" onclick="answer(this,false)">C. एल-नीनो का भारतीय मानसून से कोई संबंध नहीं है।</button>
+<button class="option" onclick="answer(this,false)">D. मानसून की दिशा पूरे वर्ष एक जैसी रहती है।</button>
+<div class="feedback" id="feedback"></div><p class="sub">व्याख्या: भारतीय मानसून बहु-कारकीय प्रणाली है। स्थल-समुद्र तापांतर, ITCZ, जेट धाराएं, हिंद महासागर की स्थितियां और ENSO जैसे कारक इसे प्रभावित करते हैं।</p>
+</div></section>
+<section class="section" id="resources"><div class="section-head"><div><h2>अध्ययन संसाधन</h2><p class="sub">अपनी तैयारी को व्यवस्थित करने के लिए।</p></div></div>
+<div class="grid">
+ <article class="card"><div class="icon">📅</div><h3>30-दिवसीय योजना</h3><p>पढ़ाई, अभ्यास और रिवीजन को संतुलित करने का ढांचा।</p><button onclick="openInfo('30-दिवसीय अध्ययन योजना','दिन 1–20: विषयवार अध्ययन और साथ में MCQ। दिन 21–25: कमजोर टॉपिक का रिवीजन। दिन 26–28: सेक्शनल टेस्ट। दिन 29–30: गलतियों का विश्लेषण और संक्षिप्त पुनरावृत्ति।')">योजना खोलें</button></article>
+ <article class="card"><div class="icon">🧾</div><h3>Mains उत्तर लेखन</h3><p>भूमिका, मुख्य भाग, उदाहरण/आरेख और निष्कर्ष।</p><button onclick="openInfo('Mains उत्तर लेखन','उत्तर की शुरुआत प्रश्न की मांग के अनुरूप 2–3 पंक्तियों की भूमिका से करें। मुख्य भाग में उपशीर्षक, तथ्य, उदाहरण और जहां उपयोगी हो आरेख दें। अंत में संतुलित निष्कर्ष लिखें। शब्द-सीमा का पालन करें।')">फॉर्मेट देखें</button></article>
+ <article class="card"><div class="icon">🔖</div><h3>महत्वपूर्ण लिंक</h3><p>आधिकारिक वेबसाइटों और परीक्षा सूचनाओं तक पहुंच।</p><button onclick="openInfo('महत्वपूर्ण लिंक','UPSC: upsc.gov.in | RPSC: rpsc.rajasthan.gov.in | PIB: pib.gov.in | NCERT: ncert.nic.in | राजस्थान सरकार: rajasthan.gov.in')">लिंक देखें</button></article>
+</div></section>
+<div class="notice"><b>महत्वपूर्ण:</b> यह वेबसाइट अभी एक शुरुआती फ्रंट-एंड नमूना है। इसमें दिखाया गया प्रश्न अभ्यास हेतु है। वास्तविक नोट्स, अपडेटेड करंट अफेयर्स, लॉगिन, टेस्ट-रिजल्ट, PDF लाइब्रेरी और एडमिन पैनल जोड़ने के लिए अलग सामग्री और बैकएंड/होस्टिंग की जरूरत होगी। परीक्षा संबंधी अंतिम जानकारी हमेशा UPSC/RPSC की आधिकारिक वेबसाइट से जांचें।</div>
+</main>
+<footer><div class="foot"><div><b>अध्ययन पथ</b><br><small>UPSC और RAS अभ्यर्थियों के लिए हिंदी अध्ययन मंच।</small></div><div><small>सीखें • अभ्यास करें • दोहराएं • आगे बढ़ें</small></div></div></footer>
+<div class="modal" id="modal" onclick="if(event.target===this)this.classList.remove('show')"><div class="modal-box"><div class="modal-top"><h3 id="modalTitle"></h3><button class="close" onclick="document.getElementById('modal').classList.remove('show')">बंद करें ✕</button></div><p id="modalText"></p></div></div>
+<script>
+function openInfo(title,body){document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=body;document.getElementById('modal').classList.add('show')}
+function answer(btn,correct){document.querySelectorAll('.option').forEach(x=>x.style.borderColor='');btn.style.borderColor=correct?'#247a62':'#c64b4b';document.getElementById('feedback').textContent=correct?'सही उत्तर! शाबाश।':'यह सही उत्तर नहीं है। सही विकल्प B है।';document.getElementById('feedback').style.color=correct?'#247a62':'#b13d3d'}
+function filterCards(){let q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('#featureGrid .card').forEach(c=>{c.style.display=c.dataset.search.toLowerCase().includes(q)||c.innerText.toLowerCase().includes(q)?'':'none'})}
+</script>
+</body></html>
